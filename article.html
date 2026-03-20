@@ -1,0 +1,52 @@
+<!--article-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article - TechHub</title>
+  <meta name="description" content="Read in-depth tech news articles on TechHub.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="nav-brand">
+    <h1>TechHub</h1>
+  </div>
+  <nav id="navMenu">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="category.html" class="nav-link">Categories</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+  </nav>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<main class="content">
+  <article id="articleContainer">
+    <!-- script.js will inject article here based on ?id= -->
+  </article>
+
+  <div class="ad-container">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-XXXXXXXX"
+         data-ad-slot="1234567890"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 TechHub • Tech news, AI, gadgets & startups.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

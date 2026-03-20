@@ -1,0 +1,45 @@
+<!--category-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - TechHub</title>
+    <meta name="description" content="Browse TechHub categories: AI, gadgets, startups, programming and more.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="nav-brand">
+        <h1>TechHub</h1>
+    </div>
+    <nav id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="category.html" class="nav-link active">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Explore Tech Categories</h2>
+        <p>Deep dives into AI, gadgets, startups, coding, and more</p>
+    </div>
+</section>
+
+<section class="articles " id="categoryArticles">
+    <!-- Category-wise news will be injected by JS -->
+</section>
+<script src="script.js"></script>
+
+<footer class="footer" >
+  <div class="footer-inner">
+    <p>© 2026 TechHub • Tech news, AI, gadgets & startups.</p>
+  </div>
+</footer>
+
+</body>
+</html>
